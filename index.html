@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flash Study: Flashcards – Privacy Policy</title>
+  <meta name="description" content="Privacy Policy for Flash Study: Flashcards – the smart iOS flashcard app with spaced repetition." />
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --bg: #f5f5f7;
+      --surface: #ffffff;
+      --text-primary: #1d1d1f;
+      --text-secondary: #6e6e73;
+      --accent: #007aff;
+      --accent-hover: #0066d6;
+      --border: #e0e0e5;
+      --shadow: 0 2px 12px rgba(0, 0, 0, 0.07);
+      --radius: 14px;
+      --max-width: 720px;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text-primary);
+      line-height: 1.65;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ── Header ── */
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 48px 24px 40px;
+      text-align: center;
+    }
+
+    .app-icon {
+      width: 80px;
+      height: 80px;
+      border-radius: 18px;
+      background: linear-gradient(145deg, #007aff, #5856d6);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 20px;
+      box-shadow: 0 4px 16px rgba(0, 122, 255, 0.3);
+    }
+
+    .app-icon svg {
+      width: 44px;
+      height: 44px;
+      fill: #fff;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: -0.4px;
+      color: var(--text-primary);
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 1.05rem;
+      color: var(--text-secondary);
+      max-width: 480px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .badge {
+      display: inline-block;
+      margin-top: 14px;
+      padding: 5px 14px;
+      background: #f0f4ff;
+      color: var(--accent);
+      border-radius: 20px;
+      font-size: 0.82rem;
+      font-weight: 500;
+      letter-spacing: 0.2px;
+      border: 1px solid #d0deff;
+    }
+
+    /* ── Main layout ── */
+    main {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 40px 20px 60px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    /* ── Card blocks ── */
+    .card {
+      background: var(--surface);
+      border-radius: var(--radius);
+      padding: 28px 32px;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+    }
+
+    .card h2 {
+      font-size: 1.15rem;
+      font-weight: 600;
+      margin-bottom: 14px;
+      color: var(--text-primary);
+      letter-spacing: -0.2px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .card p {
+      color: var(--text-secondary);
+      font-size: 0.97rem;
+      margin-bottom: 12px;
+    }
+
+    .card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .card ul {
+      list-style: none;
+      padding: 0;
+      margin: 10px 0 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .card ul li {
+      font-size: 0.97rem;
+      color: var(--text-secondary);
+      padding-left: 20px;
+      position: relative;
+    }
+
+    .card ul li::before {
+      content: "•";
+      color: var(--accent);
+      position: absolute;
+      left: 4px;
+      font-weight: 700;
+    }
+
+    .card strong {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    /* ── Highlight box ── */
+    .highlight-box {
+      background: #f0f4ff;
+      border: 1px solid #d0deff;
+      border-radius: 10px;
+      padding: 16px 20px;
+      margin-top: 4px;
+      margin-bottom: 4px;
+    }
+
+    .highlight-box p {
+      font-size: 0.95rem;
+      color: #1d3a8a;
+      margin: 0;
+    }
+
+    /* ── Contact link ── */
+    .contact-link {
+      display: inline-block;
+      margin-top: 14px;
+      padding: 10px 22px;
+      background: var(--accent);
+      color: #fff;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 500;
+      transition: background 0.18s ease, transform 0.12s ease;
+    }
+
+    .contact-link:hover {
+      background: var(--accent-hover);
+      transform: translateY(-1px);
+    }
+
+    .contact-link:active {
+      transform: translateY(0);
+    }
+
+    /* ── Inline link ── */
+    a.inline {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    a.inline:hover {
+      text-decoration: underline;
+    }
+
+    /* ── Section number badge ── */
+    .section-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--accent);
+      color: #fff;
+      font-size: 0.75rem;
+      font-weight: 700;
+      margin-right: 8px;
+      flex-shrink: 0;
+      vertical-align: middle;
+      position: relative;
+      top: -1px;
+    }
+
+    /* ── Footer ── */
+    footer {
+      text-align: center;
+      padding: 32px 20px;
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      border-top: 1px solid var(--border);
+    }
+
+    footer p + p {
+      margin-top: 4px;
+      opacity: 0.7;
+    }
+
+    /* ── Effective date bar ── */
+    .meta-bar {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      margin-bottom: 20px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .meta-bar span {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    /* ── Responsive ── */
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.6rem;
+      }
+
+      .card {
+        padding: 22px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="app-icon" aria-hidden="true">
+      <svg viewBox="0 0 44 44" xmlns="http://www.w3.org/2000/svg">
+        <rect x="4" y="10" width="28" height="20" rx="3" fill="rgba(255,255,255,0.25)"/>
+        <rect x="10" y="14" width="28" height="20" rx="3" fill="rgba(255,255,255,0.6)"/>
+        <line x1="16" y1="21" x2="32" y2="21" stroke="rgba(0,100,200,0.7)" stroke-width="2" stroke-linecap="round"/>
+        <line x1="16" y1="26" x2="26" y2="26" stroke="rgba(0,100,200,0.5)" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <h1>Flash Study: Flashcards</h1>
+    <p>Learn faster with smart flashcards, progress tracking, and adaptive learning.</p>
+    <span class="badge">Privacy Policy</span>
+  </header>
+
+  <main>
+
+    <!-- Intro -->
+    <section class="card" aria-labelledby="intro-heading">
+      <h2 id="intro-heading">Our Commitment to Your Privacy</h2>
+
+      <div class="meta-bar">
+        <span>📅 Effective date: 17 March 2026</span>
+        <span>🔄 Last updated: 17 March 2026</span>
+      </div>
+
+      <p>
+        Flash Study: Flashcards ("Flash Study", "we", "our", or "us") is an iOS application built to
+        help you study smarter. We take your privacy seriously. This Privacy Policy explains what
+        information the app collects, how it is used, and the choices you have.
+      </p>
+      <div class="highlight-box">
+        <p>
+          <strong>Short version:</strong> Flash Study stores your flashcard data locally on your device.
+          We do not collect, sell, or share your personal information with third parties.
+        </p>
+      </div>
+    </section>
+
+    <!-- 1. Information We Collect -->
+    <section class="card" aria-labelledby="collect-heading">
+      <h2 id="collect-heading"><span class="section-num">1</span> Information We Collect</h2>
+      <p>Flash Study is designed to work entirely on your device. We collect as little data as possible:</p>
+      <ul>
+        <li><strong>Flashcard content</strong> — the decks, cards, and text you create are stored locally on your device using iOS standard storage. This data never leaves your device unless you explicitly export it.</li>
+        <li><strong>Study progress & statistics</strong> — your review history, scores, and streak data are stored locally and used only to power the app's spaced repetition features.</li>
+        <li><strong>App preferences</strong> — settings such as theme, notification preferences, and display options are stored locally on your device.</li>
+      </ul>
+      <p>
+        We do <strong>not</strong> collect your name, email address, location, payment details, or any
+        other personally identifiable information through the app itself.
+      </p>
+    </section>
+
+    <!-- 2. How We Use Your Information -->
+    <section class="card" aria-labelledby="use-heading">
+      <h2 id="use-heading"><span class="section-num">2</span> How We Use Your Information</h2>
+      <p>The data stored on your device is used solely to provide and improve app functionality:</p>
+      <ul>
+        <li>Displaying and organising your flashcard decks and cards</li>
+        <li>Scheduling card reviews using the spaced repetition algorithm</li>
+        <li>Showing your study streaks and performance statistics</li>
+        <li>Saving your personalisation settings between sessions</li>
+      </ul>
+      <p>
+        None of this data is transmitted to our servers or any third party for analytics, advertising,
+        or any other purpose.
+      </p>
+    </section>
+
+    <!-- 3. Data Storage & Security -->
+    <section class="card" aria-labelledby="storage-heading">
+      <h2 id="storage-heading"><span class="section-num">3</span> Data Storage &amp; Security</h2>
+      <p>
+        All your data is stored locally on your iOS device and is protected by iOS's built-in
+        app sandboxing and encryption. Your data is included in iCloud and local iTunes/Finder
+        backups if you have those enabled — this is controlled entirely by your iOS settings,
+        not by Flash Study.
+      </p>
+      <p>
+        We do not operate any servers or databases that store your flashcard content. Because data
+        lives on your device, deleting the app will permanently remove all associated data.
+      </p>
+    </section>
+
+    <!-- 4. Third-Party Services -->
+    <section class="card" aria-labelledby="third-party-heading">
+      <h2 id="third-party-heading"><span class="section-num">4</span> Third-Party Services</h2>
+      <p>
+        Flash Study does not currently integrate any third-party analytics, advertising SDKs, or
+        data collection services. Should this change in the future, this Privacy Policy will be
+        updated and users will be notified.
+      </p>
+      <p>
+        The app is distributed through the Apple App Store. Apple may collect certain usage and
+        diagnostic data as part of their platform — this is governed by
+        <a class="inline" href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's Privacy Policy</a>.
+      </p>
+    </section>
+
+    <!-- 5. Children's Privacy -->
+    <section class="card" aria-labelledby="children-heading">
+      <h2 id="children-heading"><span class="section-num">5</span> Children's Privacy</h2>
+      <p>
+        Flash Study is suitable for users of all ages, including students and younger learners.
+        The app does not knowingly collect any personal information from children under the age
+        of 13. Since all data is stored locally and no accounts are required, no personal information
+        is transmitted or stored on our end at any time.
+      </p>
+    </section>
+
+    <!-- 6. Your Rights -->
+    <section class="card" aria-labelledby="rights-heading">
+      <h2 id="rights-heading"><span class="section-num">6</span> Your Rights &amp; Choices</h2>
+      <p>Because your data is stored entirely on your device, you are always in full control:</p>
+      <ul>
+        <li><strong>Access &amp; export</strong> — your cards and decks are always visible and accessible within the app.</li>
+        <li><strong>Edit &amp; delete</strong> — you can edit or delete any card, deck, or data at any time from within the app.</li>
+        <li><strong>Full deletion</strong> — deleting Flash Study from your device removes all associated data permanently.</li>
+      </ul>
+    </section>
+
+    <!-- 7. Changes to This Policy -->
+    <section class="card" aria-labelledby="changes-heading">
+      <h2 id="changes-heading"><span class="section-num">7</span> Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time to reflect changes in the app or
+        applicable laws. Any updates will be posted on this page with a revised effective date.
+        We encourage you to review this page periodically. Continued use of Flash Study after
+        any changes constitutes your acceptance of the updated policy.
+      </p>
+    </section>
+
+    <!-- 8. Contact -->
+    <section class="card" aria-labelledby="contact-heading">
+      <h2 id="contact-heading"><span class="section-num">8</span> Contact Us</h2>
+      <p>
+        If you have any questions, concerns, or requests regarding this Privacy Policy or the way
+        Flash Study handles your data, please don't hesitate to get in touch.
+      </p>
+      <a class="contact-link" href="mailto:flash.study.flashcards@gmail.com">flash.study.flashcards@gmail.com</a>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 Flash Study. All rights reserved.</p>
+    <p>Built for smarter studying.</p>
+  </footer>
+
+</body>
+</html>
